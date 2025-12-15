@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Spline Viewer -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.11/build/spline-viewer.js"></script>
+</head>
+<body>
+
+    <!-- ===== Header ===== -->
+    <header class="header">
+        <a href="#" class="logo">SanojTech.</a>
+
+        <!-- Hamburger Icon -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <a href="#" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="services.html">Services</a>
+            <a href="hire.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ===== Home Section ===== -->
+    <section class="home">
+        <div class="home-content">
+            <h1>Hi, I'am Sanoj</h1>
+            <h3>Full Stack Developer</h3>
+            <p>
+                I am a dedicated Full Stack Developer specializing in delivering clean,
+                fast, and powerful applications from end-to-end. My technical stack
+                includes React and modern frontend frameworks, paired with robust
+                backend development using Node.js, PHP, and the Laravel framework.
+                My core proficiency is in JavaScript and full-stack architecture.
+            </p>
+
+            <div class="btn-box">
+                <a href="hire.html">Hire Me</a>
+                <a href="https://github.com/Sanoj612" target="_blank">Github</a>
+            </div>
+        </div>
+
+        <!-- 3D Robot -->
+        <spline-viewer
+            class="robot-3d"
+            url="https://prod.spline.design/A2SdCp0jXJ9fr9Ev/scene.splinecode"
+            loading="eager"
+            antialias="true"
+            dpr="2">
+        </spline-viewer>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer style="
+        width:100%;
+        background:#081b29;
+        color:#ededed;
+        text-align:center;
+        padding:20px 10%;
+        border-top:1px solid rgba(255,255,255,0.08);
+        font-size:14px;
+    ">
+        <p style="margin:0;">
+            © 2025 <span style="color:#00abf0; font-weight:600;">SanojTech</span>.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- ===== Hamburger Menu Script ===== -->
+    <script>
+        const toggle = document.getElementById('menu-toggle');
+        const navbar = document.getElementById('navbar');
+
+        toggle.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

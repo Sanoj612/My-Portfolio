@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Services</title>
+<link rel="stylesheet" href="global.css">
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #081b29;
+        font-family: Arial, sans-serif;
+        color: #ededed;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: 50px auto;
+        padding: 20px;
+    }
+
+    h1 {
+        color: #00abf0;
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 32px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    /* Services Grid */
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+        gap: 25px;
+    }
+
+    /* Service Card */
+    .service-card {
+        background: #0c2233;
+        border: 2px solid #00abf0;
+        padding: 25px;
+        border-radius: 12px;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 0 15px rgba(0, 171, 240, 0.25);
+    }
+
+    .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 0 25px rgba(0, 171, 240, 0.4);
+        border-color: #00d4ff;
+    }
+
+    .service-icon {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 15px;
+        filter: drop-shadow(0 0 6px #00abf0);
+    }
+
+    .service-title {
+        color: #00abf0;
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .service-desc {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #d5d5d5;
+    }
+
+    /* Back Button */
+    .back-btn {
+        display: block;
+        width: fit-content;
+        margin: 40px auto 0;
+        padding: 10px 20px;
+        border: 2px solid #00abf0;
+        color: #ffffff;
+        border-radius: 6px;
+        text-decoration: none;
+        transition: 0.3s;}
+
+    .back-btn:hover {
+        background: #00abf0;
+        color: #000;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>My Services</h1>
+
+    <div class="services-grid">
+
+        <!-- Web App Development -->
+        <div class="service-card">
+            <img src="Images/Services/serve1.png" class="service-icon">
+            <div class="service-title">Web Application Development</div>
+            <div class="service-desc">
+                Modern, responsive, and high-performance web apps with React, Node.js, Laravel, and MySQL.
+            </div>
+        </div>
+
+        <!-- AI & Automation -->
+        <div class="service-card">
+            <img src="Images/Services/serve2.png" class="service-icon">
+            <div class="service-title">AI & Automation</div>
+            <div class="service-desc">
+                Custom AI solutions like chatbots, resume analyzers, and workflow automation for businesses.
+            </div>
+        </div>
+
+        <!-- API Development -->
+        <div class="service-card">
+            <img src="Images/Services/serve3.png" class="service-icon">
+            <div class="service-title">API Development</div>
+            <div class="service-desc">
+                Build secure, scalable REST APIs and integrate services like EmailJS, payments, and cloud.
+            </div>
+        </div>
+
+        <!-- Portfolio Websites -->
+        <div class="service-card">
+            <img src="Images/Services/serve4.png" class="service-icon">
+            <div class="service-title">Portfolio Websites</div>
+            <div class="service-desc">
+                Clean and professional portfolio sites designed to represent your brand uniquely.
+            </div>
+        </div>
+
+        <!-- E-commerce -->
+        <div class="service-card">
+            <img src="Images/Services/serve5.png" class="service-icon">
+            <div class="service-title">E-Commerce Solutions</div>
+            <div class="service-desc">
+                Complete online stores with admin dashboards, product management & secure checkout.
+            </div>
+        </div>
+
+        <!-- Database Design -->
+        <div class="service-card">
+            <img src="Images/Services/serve6.png" class="service-icon">
+            <div class="service-title">Database Design</div>
+            <div class="service-desc">
+                Optimized MySQL database design, indexing, performance tuning, and data modeling.
+            </div>
+        </div>
+
+        <!-- Bug Fixing -->
+        <div class="service-card">
+            <img src="Images/Services/serve7.png" class="service-icon">
+            <div class="service-title">Bug Fixing</div>
+            <div class="service-desc">
+                Fix UI/UX issues, backend errors, API problems, and system crashes efficiently.
+            </div>
+        </div>
+
+        <!-- Deployment -->
+        <div class="service-card">
+            <img src="Images/Services/serve8.png" class="service-icon">
+            <div class="service-title">Deployment & Hosting</div>
+            <div class="service-desc">
+                Deploy apps to AWS, Vercel, Netlify, and custom domains with DNS + SSL setup.
+            </div>
+        </div>
+
+    </div>
+
+    <a href="index.html" class="back-btn">← Go Back</a>
+
+</div>
+
+</body>
+</html>
